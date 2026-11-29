@@ -83,6 +83,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/2f684a82-37d0-483a-b279-32b37460c491" />
 
 
+
 ## Viva-Voce Questions
 
 ●	What is the difference between a latch and a flip-flop?
